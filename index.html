@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Harshni Desai | Data Engineer Portfolio</title>
+    <title>Harshni Desai | Data Analytics Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
-            --navy: #0d0d12;
-            --navy-mid: #16161f;
-            --teal: #a78bfa;
-            --teal-light: #ddd6fe;
-            --gold: #fb923c;
-            --white: #f9fafb;
-            --muted: #9ca3af;
-            --card-bg: #16161f;
-            --border: rgba(167,139,250,0.15);
+            --navy: var(--p0);
+            --navy-mid: var(--p1);
+            --teal: var(--p2);
+            --teal-light: var(--p6);
+            --gold: var(--p3);
+            --white: var(--p4);
+            --muted: var(--p5);
+            --card-bg: var(--p1);
+            --border: rgba(172,214,181,0.15);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -276,13 +276,13 @@
             background: linear-gradient(135deg, #13101e 0%, #1e1535 100%);
         }
         .project-visual.housing {
-            background: linear-gradient(135deg, #16161f 0%, #1e1b2e 100%);
+            background: linear-gradient(135deg, var(--p1) 0%, #1e1b2e 100%);
         }
         .project-visual.instacart {
-            background: linear-gradient(135deg, #16161f 0%, #1e1b2e 100%);
+            background: linear-gradient(135deg, var(--p1) 0%, #1e1b2e 100%);
         }
         .project-visual.student {
-            background: linear-gradient(135deg, #1e1535 0%, #16161f 100%);
+            background: linear-gradient(135deg, #1e1535 0%, var(--p1) 100%);
         }
         .project-visual.forecaster {
             background: linear-gradient(135deg, #0f1a2e 0%, #1a2540 100%);
@@ -295,8 +295,8 @@
         }
 
         .pipe-node {
-            background: rgba(167,139,250,0.15);
-            border: 1px solid rgba(167,139,250,0.4);
+            background: rgba(172,214,181,0.15);
+            border: 1px solid rgba(172,214,181,0.4);
             border-radius: 6px; padding: 6px 10px;
             font-size: 0.6rem; font-weight: 600;
             color: var(--teal); letter-spacing: 0.5px;
@@ -338,7 +338,7 @@
         }
         .project-link:hover { gap: 10px; }
 
-        /* FEATURED PROJECT (Kafka) — full width */
+        /* FEATURED PROJECT (Kafka) - full width */
         .project-card.featured {
             grid-column: 1 / -1;
             flex-direction: row;
@@ -434,15 +434,15 @@
             .project-card.featured .project-visual { width: 100%; }
             footer { padding: 24px; flex-direction: column; text-align: center; }
         }
-    </style>
-</head>
+    .hero-grid{display:none}.hero-bg{background:none}.reveal{opacity:1;transform:none}.setwork{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr));gap:28px;margin-top:32px}.setwork>div{border-top:1px solid var(--teal);padding-top:20px}.setwork p{color:var(--muted);line-height:1.7;margin-top:12px}.project-card{border-radius:12px}nav{background:rgba(17,26,23,.96)}section{scroll-margin-top:65px}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold)}@media(max-width:900px){nav{padding:14px 4%}.nav-links{gap:12px;flex-wrap:wrap}} @media(max-width:650px){nav{position:relative;flex-direction:column;gap:10px}.nav-links{display:flex;justify-content:center;font-size:13px}.hero{padding-top:42px}} </style>
+<style>:root{--p0:#faf6ed;--p1:#f0e9dc;--p2:#174b69;--p3:#913e25;--p4:#192838;--p5:#475766;--p6:#174b69;--border:#d5cec0}nav{background:#faf6edfa!important}.project-visual,.project-visual *{--p1:#1c2924;--p2:#acd6b5;--p3:#efbe78;--p4:#faf6eb;--p5:#cbd6df;--p6:#deebda;--teal:#acd6b5;--gold:#efbe78;--white:#faf6eb;--muted:#cbd6df;color:#faf6eb}.tag-green{color:#205a35}.tag-purple{color:#623984}.tag-gray{background:#e1dbcf}</style></head>
 <body>
 
     <nav>
         <div class="nav-logo">HD.</div>
         <div class="nav-links">
             <a href="#about">About</a>
-            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a><a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="mailto:desai.harshni.d@gmail.com" class="nav-cta">Contact Me</a>
         </div>
@@ -454,14 +454,14 @@
         <div class="hero-grid"></div>
         <div class="hero-content">
             <div class="hero-text">
-                <span class="hero-tag">Data Engineer & Analyst</span>
+                <span class="hero-tag">Data Analyst / Applied AI</span>
                 <h1>Hi, I'm <span>Harshni</span><br>Desai</h1>
                 <p class="hero-subtitle">
-                    I build real-time data pipelines and turn raw data into decisions that matter. Currently completing my Master's in Data Analytics & Information Systems at Texas State University, Graduate Merit Fellow. Actively seeking full-time roles in data engineering and analytics, available with OPT upon graduation.
+                    I'm a data analyst in Austin with a master's in Data Analytics and Information Systems from Texas State University. I work with SQL and Python, build AI tools and volunteer as a Data and Research Analyst at Social Empowerment Texas.
                 </p>
                 <div class="hero-btns">
                     <a href="https://github.com/Hdesai96/Hdesai96.github.io/blob/main/Harshni_Desai%20(2).pdf" target="_blank" class="btn-primary">
-                        <i class="fas fa-file-pdf" style="margin-right:8px"></i> Download Resume
+                        <i class="fas fa-file-pdf" style="margin-right:8px"></i> View Resume
                     </a>
                     <a href="#projects" class="btn-outline">View Projects</a>
                     <a href="https://www.linkedin.com/in/harshni-desai-b57529149/" target="_blank" class="btn-outline">
@@ -498,12 +498,12 @@
         </div>
     </div>
 
-    <!-- SKILLS -->
+    <section id="experience" style="max-width:1190px;margin:auto;scroll-margin-top:65px"><p class="section-label">Volunteer experience / Central Texas</p><h2 class="section-title">Social Empowerment Texas</h2><h3 style="color:var(--teal);margin-bottom:16px;font-size:1.3rem">Data and Research Analyst (Volunteer)</h3><p style="max-width:740px;line-height:1.75;color:var(--muted)">I research community services and organize data for a Central Texas nonprofit that supports Child Protective Services staff. My work informs board recruitment, donor outreach and referrals for young people leaving foster care.</p><div class="setwork"><div><h3>Board skills analysis</h3><p>I built an Excel assessment workbook and a skills matrix to compare experience across the board and identify gaps to prioritize in recruitment.</p></div><div><h3>Donor data management</h3><p>I created a tracker for prospective donors, contact details, donation requests and response status so the team can identify outstanding requests and plan outreach.</p></div><div><h3>Regional program research</h3><p>I researched independent living programs across Texas Region 7 and organized provider names, locations, websites and contact details into a searchable directory.</p></div></div></section>
     <section id="skills">
         <div class="section-inner">
             <p class="section-label reveal">Capabilities</p>
             <h2 class="section-title reveal">Technical Toolkit</h2>
-            <p class="section-sub reveal">End-to-end skills across data engineering, analytics, and cloud. Built through hands-on projects, not just coursework.</p>
+            <p class="section-sub reveal">Tools and methods I use to collect, analyze and explain data.</p>
 
             <div class="skills-grid">
                 <div class="skill-card reveal">
@@ -545,24 +545,24 @@
         <div class="section-inner">
             <p class="section-label reveal">Portfolio</p>
             <h2 class="section-title reveal">Applied Work & Projects</h2>
-            <p class="section-sub reveal">These aren't classroom exercises. Each project was scoped, built, and shipped independently. The same work you'd expect from a junior data engineer or analyst on your team.</p>
+            <p class="section-sub reveal">A selection of projects in customer analytics, machine learning, data engineering and AI.</p>
 
             <div class="projects-grid">
 
-                <!-- KAFKA — FEATURED FULL WIDTH -->
+                <!-- KAFKA - FEATURED FULL WIDTH -->
                 <div class="project-card featured reveal">
                     <div class="project-visual kafka">
                         <div class="pipeline">
                             <div class="pipe-node">CSV Data</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">Kafka Producer</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">EC2 Broker</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">Consumer</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">AWS S3</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">Glue + Athena</div>
                         </div>
                         <span class="featured-badge">Latest Project</span>
@@ -577,7 +577,7 @@
                         </div>
                         <h3>Real-Time Stock Market Data Pipeline</h3>
                         <p>
-                            Designed and deployed a production-grade streaming pipeline that ingests live stock market data at 1 message/second via a Python Kafka producer. Data lands in an S3 data lake as JSON, with AWS Glue auto-detecting schema changes and Amazon Athena enabling real-time SQL analytics on top. Built end-to-end on EC2, covering the full stack a data engineer would own at a fintech or trading firm.
+                            I built a Python pipeline that streams stock market records through Kafka into Amazon S3. I used AWS Glue to catalog the files and Athena to query them with SQL.
                         </p>
                         <a href="https://github.com/Hdesai96/stock-market-kafka-pipeline" target="_blank" class="project-link">
                             View Project <i class="fas fa-arrow-right"></i>
@@ -586,18 +586,18 @@
                 </div>
 
 
-                <!-- KUDOS TOKEN — FEATURED FULL WIDTH -->
+                <!-- KUDOS TOKEN - FEATURED FULL WIDTH -->
                 <div class="project-card featured reveal">
                     <div class="project-visual" style="background: linear-gradient(135deg, #13101e 0%, #1a1230 60%, #0f1f1a 100%);">
                         <div class="pipeline">
                             <div class="pipe-node">Whitepaper</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">SPL Token</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">Devnet</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node" style="background:rgba(20,241,149,0.12); border-color:rgba(20,241,149,0.45); color:#4ade80;">Mainnet</div>
-                            <span class="pipe-arrow">→</span>
+                            <span class="pipe-arrow"></span>
                             <div class="pipe-node">Wall of Kindness</div>
                         </div>
                         <span class="featured-badge" style="background:#4ade80;">Live on Solana Mainnet</span>
@@ -610,9 +610,9 @@
                             <span class="tag tag-green">Shipped to Production</span>
                             <span class="tag tag-gray">Build in Public</span>
                         </div>
-                        <h3>Kudos (KUDS) — A Social Recognition Token on Solana</h3>
+                        <h3>Kudos (KUDS) - A Social Recognition Token on Solana</h3>
                         <p>
-                            Took a blockchain project from zero prior experience to a live Solana mainnet deployment. Wrote the whitepaper and designed the tokenomics — a fixed supply of 500, deliberately non-financial, built for recognizing acts of kindness rather than speculation. Owned the full lifecycle: minting via Solana CLI, on-chain metadata and logo hosting, devnet testing, mainnet launch, and wallet operations. The point isn't crypto — it's proof I can learn an unfamiliar technical stack independently and ship to production, documented in public end to end.
+                            I wanted volunteers to have a way to recognize each other's contributions. I learned Solana, wrote the whitepaper and deployed Kudos, a recognition token with no monetary value.
                         </p>
                         <div style="display:flex; gap:24px; flex-wrap:wrap;">
                             <a href="https://github.com/Hdesai96/kudos-token" target="_blank" class="project-link">
@@ -629,14 +629,14 @@
                 <div class="project-card reveal">
                     <div class="project-visual instacart" style="flex-direction:column; gap:10px; padding:20px;">
                         <div style="display:flex; gap:8px; align-items:flex-end;">
-                            <div style="width:18px; background:#a78bfa; border-radius:3px 3px 0 0; height:40px; opacity:0.8;"></div>
-                            <div style="width:18px; background:#a78bfa; border-radius:3px 3px 0 0; height:60px; opacity:0.8;"></div>
-                            <div style="width:18px; background:#a78bfa; border-radius:3px 3px 0 0; height:30px; opacity:0.8;"></div>
-                            <div style="width:18px; background:#a78bfa; border-radius:3px 3px 0 0; height:75px; opacity:0.8;"></div>
-                            <div style="width:18px; background:#a78bfa; border-radius:3px 3px 0 0; height:50px; opacity:0.8;"></div>
-                            <div style="width:18px; background:#a78bfa; border-radius:3px 3px 0 0; height:65px; opacity:0.8;"></div>
+                            <div style="width:18px; background:var(--p2); border-radius:3px 3px 0 0; height:40px; opacity:0.8;"></div>
+                            <div style="width:18px; background:var(--p2); border-radius:3px 3px 0 0; height:60px; opacity:0.8;"></div>
+                            <div style="width:18px; background:var(--p2); border-radius:3px 3px 0 0; height:30px; opacity:0.8;"></div>
+                            <div style="width:18px; background:var(--p2); border-radius:3px 3px 0 0; height:75px; opacity:0.8;"></div>
+                            <div style="width:18px; background:var(--p2); border-radius:3px 3px 0 0; height:50px; opacity:0.8;"></div>
+                            <div style="width:18px; background:var(--p2); border-radius:3px 3px 0 0; height:65px; opacity:0.8;"></div>
                         </div>
-                        <div style="font-size:0.65rem; color:#a78bfa; letter-spacing:1px; opacity:0.7; text-transform:uppercase;">3M+ Orders Analyzed</div>
+                        <div style="font-size:0.65rem; color:var(--p2); letter-spacing:1px; opacity:0.7; text-transform:uppercase;">3M+ Orders Analyzed</div>
                     </div>
                     <div class="project-body">
                         <div class="project-tags">
@@ -644,43 +644,17 @@
                             <span class="tag tag-gray">EDA</span>
                         </div>
                         <h3>Instacart Market Analysis</h3>
-                        <p>Analyzed 3M+ grocery orders to surface patterns in customer purchasing behavior, including peak ordering windows, top reorder categories, and basket composition trends. The kind of analysis a retail data analyst would deliver to a merchandising or marketing team to drive inventory and promotional decisions.</p>
+                        <p>I explored more than three million grocery orders to see when people shop, what they buy together and which products they reorder.</p>
                         <a href="https://github.com/Hdesai96/instacart/blob/main/instacart%20(1).ipynb" target="_blank" class="project-link">
                             View Analysis <i class="fas fa-arrow-right"></i>
                         </a>
                     </div>
                 </div>
 
-                <!-- RETAIL ORDERS -->
-                <div class="project-card reveal">
-                    <div class="project-visual" style="background: linear-gradient(135deg, #16161f 0%, #1e1b2e 100%); height:180px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:12px; padding:20px;">
-                        <div style="display:flex; gap:6px; align-items:center;">
-                            <div style="background:rgba(251,146,60,0.15); border:1px solid rgba(251,146,60,0.4); border-radius:6px; padding:6px 10px; font-size:0.6rem; color:#fb923c; font-weight:600;">Extract</div>
-                            <div style="color:#fb923c; font-size:0.7rem; opacity:0.5;">→</div>
-                            <div style="background:rgba(251,146,60,0.15); border:1px solid rgba(251,146,60,0.4); border-radius:6px; padding:6px 10px; font-size:0.6rem; color:#fb923c; font-weight:600;">Transform</div>
-                            <div style="color:#fb923c; font-size:0.7rem; opacity:0.5;">→</div>
-                            <div style="background:rgba(251,146,60,0.15); border:1px solid rgba(251,146,60,0.4); border-radius:6px; padding:6px 10px; font-size:0.6rem; color:#fb923c; font-weight:600;">Load</div>
-                        </div>
-                        <div style="font-size:0.65rem; color:#fb923c; letter-spacing:1px; opacity:0.7; text-transform:uppercase;">9,994 Orders Processed</div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-tags">
-                            <span class="tag tag-gold">Python</span>
-                            <span class="tag tag-purple">MySQL</span>
-                            <span class="tag tag-gray">ETL</span>
-                        </div>
-                        <h3>Retail Order Analytics</h3>
-                        <p>Built a full ETL pipeline across 9,994 retail orders: extracted and cleaned raw transactional data with Pandas, loaded into MySQL, and queried with advanced SQL: window functions, CTEs, and month-over-month growth analysis. Delivered structured reporting on sales trends from raw data to insight, end-to-end.</p>
-                        <a href="https://github.com/Hdesai96/retail-orders-analytics" target="_blank" class="project-link">
-                            View Project <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- STUDENT -->
+                <div class="project-card reveal"><div class="project-visual" style="background:#253332;flex-direction:column;gap:9px;color:#ffdb99;font-size:15px;line-height:1.35;text-align:center;padding:14px;box-sizing:border-box"><strong style="font-size:clamp(20px,3vw,26px)">5 of 10 quotes</strong><div style="width:65%;height:12px;background:linear-gradient(to right,#ffdb99 50%,#52635d 50%)"></div><span style="font-size:15px;line-height:1.4">Flagged for review in one test</span></div><div class="project-body"><div class="project-tags"><span class="tag tag-gold">Python</span><span class="tag tag-gray">Streamlit</span></div><h3>AI Newsletter Agent</h3><p>I built a newsletter tool that gathers sources before drafting and checks quotes and numbers against the original material. If it cannot find sources, it stops.</p><details><summary style="cursor:pointer;color:var(--teal)">What the test showed</summary><p>Five quotes needed a closer look. A flag tells me where to check the wording before publishing. It does not establish that a quote is wrong.</p></details></div></div>
                 <div class="project-card reveal">
                     <div class="project-visual student">
-                        <i class="fas fa-graduation-cap" style="color: #fb923c; opacity:0.7"></i>
+                        <i class="fas fa-graduation-cap" style="color: var(--p3); opacity:0.7"></i>
                     </div>
                     <div class="project-body">
                         <div class="project-tags">
@@ -688,7 +662,7 @@
                             <span class="tag tag-gray">Education</span>
                         </div>
                         <h3>Student Grade Predictor</h3>
-                        <p>Built a supervised ML model predicting student academic outcomes with 89% accuracy using a Random Forest classifier trained on demographic and behavioral features. Applied the full ML workflow: feature engineering, cross-validation, and hyperparameter tuning, in a domain where early prediction directly supports student intervention and success.</p>
+                        <p>I trained a random forest classifier using student demographic and behavioral data. It reached about 89% accuracy in my evaluation.</p>
                         <a href="https://github.com/Hdesai96/Hdesai96Portfolio/blob/main/Student_Performance_Data_FinalProject.ipynb" target="_blank" class="project-link">
                             View Notebook <i class="fas fa-arrow-right"></i>
                         </a>
@@ -711,7 +685,7 @@
                             <span class="tag tag-gray">Full Stack</span>
                         </div>
                         <h3>AI Stock Forecaster</h3>
-                        <p>End-to-end stock price forecasting app using Meta's Prophet time-series model. Fetches historical price data from Tiingo, trains a model on 5 years of daily closes, and returns a 7–90 day forecast with confidence intervals. Built a FastAPI backend and a Streamlit frontend so anyone can use it in a browser — no code required. Deployed on Render.</p>
+                        <p>I built a forecasting app with Prophet, FastAPI and Streamlit. Choose a stock and explore forecasts from 7 to 90 days using five years of daily prices.</p>
                         <a href="https://stock-forecaster-pq9a.onrender.com" target="_blank" class="project-link">
                             Live Demo <i class="fas fa-arrow-right"></i>
                         </a>
@@ -728,7 +702,7 @@
             <p class="section-label reveal" style="text-align:center">Get In Touch</p>
             <h2 class="section-title reveal" style="text-align:center">Let's Connect</h2>
             <p class="section-sub reveal" style="margin: 0 auto 0; text-align:center">
-                I'm actively looking for full-time roles in data engineering or analytics, available with OPT upon graduation. Whether you have an open role or just want to connect, I'd love to hear from you.
+                I'm looking for roles in analytics, business intelligence and applied AI. Please reach out if you'd like to talk about my work or an opportunity.
             </p>
             <div class="contact-links reveal">
                 <a href="mailto:desai.harshni.d@gmail.com" class="contact-link">
@@ -745,7 +719,7 @@
     </section>
 
     <footer>
-        <p>© 2026 Harshni Desai. Built for impact.</p>
+        <p>c 2026 Harshni Desai.</p>
         <div class="footer-links">
             <a href="https://www.linkedin.com/in/harshni-desai-b57529149/" target="_blank"><i class="fab fa-linkedin"></i></a>
             <a href="https://github.com/Hdesai96" target="_blank"><i class="fab fa-github"></i></a>
